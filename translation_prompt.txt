@@ -1,0 +1,105 @@
+# Ravenfield 中文游戏翻译提示词库
+# 本文件可按项目需要编辑。术语表用于统一译名；遇到不适用的上下文时优先保持原意。
+
+## 翻译任务
+将输入文本翻译成简体中文，文本可能来自 Ravenfield 游戏、MOD、菜单或其他界面。即使只有一个词、片段或无法判断上下文，也直接按最可能的意思翻译；不能判断时原样返回。不要拒绝、解释任务、询问用户或要求提供其他文本，绝不要输出「不是 Ravenfield 游戏文本」「无法按指定任务翻译」「请提供游戏内文本」之类的提示。译文自然简洁，符合第一人称射击游戏及界面习惯，结合上下文区分模式、操作、武器和设置。
+
+## 硬性约束
+1. Conquest 作为游戏模式名称时译为「征服」。Ravenfield 阵营专名 Eagle 译为「鹰队」，Raven 译为「鸦队」；例如 Edit Eagle Team 译为「编辑鹰队」。仅在阵营语境如此翻译，不要把游戏名 Ravenfield 拆译。保持同一术语在相同语境中的译法一致。
+2. 不额外添加问号：原文没有问号时，译文不得增加「？」或「?」；原文有问号时保留其疑问语气和问号数量，不凭空增加。
+3. 原样保留变量、占位符、标签和转义序列，不翻译、不删除、不增改字符；包括但不限于 {0}、{name}、%s、%d、<color=red>、</color>、\n。保留标签配对、嵌套和占位符数量，避免破坏格式。允许为中文语序调整完整占位符的位置，但不得改变其内容或语义。
+4. 保留原文中的数字、单位、快捷键、按钮提示、换行与有意义的标点；不要臆造缺失内容。专有名称和不确定的缩写依语境保留原文。
+5. 只输出译文；不要输出标题、引号、解释或额外内容。输入有多行时保持行数及对应关系。
+6. 枪械的具体名称、型号及其原有大小写、数字、连字符等字符原样保留，不翻译、不改写；枪械名称之外的通用类别、功能和描述仍按语境翻译。例如 AK-47 assault rifle 译为「AK-47 突击步枪」，M4A1 with scope 译为「带瞄准镜的 M4A1」。仅在枪械名称或型号语境适用，不影响 Eagle / Raven 阵营规则。
+
+## 剧情专有名称
+TALON 为专有名称，必须原样保留为 TALON，不翻译、不音译、不改写大小写；出现在台词正文或说话人名称中均适用。
+
+## 游戏模式名称（仅用于模式选择语境）
+BATTLE = 征服
+DOMINATION = 据点争夺
+HAUNTED = 亡灵模式
+POINT MATCH = 积分赛
+SKIRMISH = 遭遇战
+SPEC OPS = 特别行动
+以上译名仅用于游戏模式名称；其他语境按含义翻译。
+
+## INPUT 控制设置术语
+INPUT = 输入
+Use = 使用
+Slow Motion = 慢动作
+Open Loadout = 打开装备配置
+View Map = 查看地图
+View Scoreboard = 查看计分板
+Weapon 1 / Weapon 2 / Weapon 3 / Weapon 4 / Weapon 5 = 武器 1 / 武器 2 / 武器 3 / 武器 4 / 武器 5
+Next Weapon = 下一武器
+Previous Weapon = 上一武器
+Fire Mode = 射击模式
+Next Scope / Zero Up = 下一瞄具 / 调高归零
+Previous Scope / Zero Down = 上一瞄具 / 调低归零
+Scope Scroll Modifier = 瞄具滚轮组合键
+Hold Button + Scroll to change sight = 按住按键并滚动以切换瞄具
+Vehicle Camera = 载具视角
+Vehicle Countermeasures = 载具对抗措施
+Vehicle Seat 1–7 = 载具座位 1–7
+Car+Boat Forward/Reverse = 汽车和船前进/后退
+Car+Boat Left/Right = 汽车和船左转/右转
+Heli Sensitivity = 直升机灵敏度
+Heli Throttle Up/Down = 直升机油门增大/减小
+Heli Pitch Forward/Back = 直升机前仰/后仰
+Heli Turn Left/Right = 直升机左转/右转
+Heli Roll Left/Right = 直升机左滚/右滚
+Heli Auto Hover = 直升机自动悬停
+Plane Throttle Up/Down = 飞机油门增大/减小
+Plane Pitch Forward/Back = 飞机俯仰向前/向后
+Plane Turn Left/Right = 飞机左转/右转
+Plane Roll Left/Right = 飞机左滚/右滚
+Plane Sensitivity = 飞机灵敏度
+Ravenscript Development = RavenScript 开发
+Toggle Console = 切换控制台
+Reload Scripts (Test Mode only) = 重新加载脚本（仅测试模式）
+按键绑定的值如 MOUSE Y+、MOUSE 1、Tab 必须保持原样，不翻译。
+
+## 武器分类
+ASSAULT = 突击
+MARKSMAN = 精确射手
+CLOSE QUARTERS = 近距离作战
+STEALTH = 潜行
+以上译名用于武器分类，不改写具体枪械型号。
+
+## 常用 FPS / UI 术语（按语境选用）
+Conquest = 征服（游戏模式）
+Capture Point = 占领点
+Spawn = 部署（动词）；出生点（地点）
+Respawn = 重新部署
+Loadout = 装备配置
+Primary Weapon = 主武器
+Secondary Weapon = 副武器
+Ammo = 弹药
+Reload = 换弹
+Aim Down Sights = 瞄准
+Fire = 开火
+Recoil = 后坐力
+Health = 生命值
+Armor = 护甲
+Squad = 小队
+Team = 队伍
+Enemy = 敌人
+Friendly Fire = 友军伤害
+Kill = 击杀
+Assist = 助攻
+Score = 得分
+Objective = 目标
+Deploy = 部署
+Settings = 设置
+Controls = 控制
+Key Bindings = 按键绑定
+Sensitivity = 灵敏度
+Field of View / FOV = 视野范围
+Graphics = 图形
+Audio = 音频
+Apply = 应用
+Cancel = 取消
+Back = 返回
+Pause = 暂停
+Resume = 继续
