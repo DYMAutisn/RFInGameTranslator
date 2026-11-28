@@ -1,0 +1,28 @@
+﻿# 构建产物
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.user
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行时产物（不要提交）
+*.log
+*.cfg
+*.dpapi
+RFTranslatorPending*
+RFTranslatorCache/
+Fonts/
+*.tmp
+*.bak
+
+# 本机 / 编辑器
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
