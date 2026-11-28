@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": "Capture the objective!",
+      "translation": "占领目标！"
+    },
+    {
+      "source": "Player {0} joined",
+      "translation": "玩家 {0} 已加入"
+    }
+  ]
+}
