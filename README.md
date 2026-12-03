@@ -1,4 +1,4 @@
-# RF In-Game Translator · beta1.0
+# RF In-Game Translator · beta2.0
 
 Ravenfield 游戏内翻译插件 / An in-game translation plugin for Ravenfield
 
@@ -10,7 +10,7 @@ Ravenfield 游戏内翻译插件 / An in-game translation plugin for Ravenfield
 
 RF In-Game Translator 是一个基于 **BepInEx 5 Mono** 的 Ravenfield 插件。它尝试识别活动的 Unity UI Text 和 TextMeshPro 文本，使用用户配置的 OpenAI Chat Completions 兼容服务翻译并替换界面文字，也提供本地采集与离线译文模式。
 
-> **测试版提示：** beta1.0 尚未完成所有游戏内与服务兼容性测试。部分界面、模组、剧情对话、复杂文本和字体可能无法正常翻译或显示。
+> **测试版提示**
 
 ### 功能
 
@@ -76,8 +76,7 @@ dotnet build InGameTranslator.csproj -c Release
 
 RF In-Game Translator is a **BepInEx 5 Mono** plugin for Ravenfield. It attempts to detect active Unity UI Text and TextMeshPro content, translate it through a user-configured OpenAI Chat Completions-compatible service, and replace the displayed text. Local collection and offline translation modes are also available.
 
-> **Beta notice:** beta1.0 has not completed all in-game and service compatibility tests. Some interfaces, mods, story dialogue, complex text, or fonts may not translate or display correctly.
-
+> **Beta notice** 
 ### Features
 
 - **Online translation:** sends eligible UI text to a compatible service you configure, with settings for endpoint, model, key, and languages.
