@@ -1,4 +1,5 @@
 # RF In-Game Translator · beta2.0
+（现在是3.0）
 
 Ravenfield 游戏内翻译插件 / An in-game translation plugin for Ravenfield
 
